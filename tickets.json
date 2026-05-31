@@ -1,0 +1,10 @@
+[
+  {
+    "id": "TKT-571F32",
+    "customer_name": "Customer",
+    "issue": "I'm frustrated, my item arrived broken",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-05-31T15:50:06.039949Z"
+  }
+]

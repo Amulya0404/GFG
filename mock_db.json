@@ -1,0 +1,67 @@
+{
+  "orders": {
+    "ORD-1001": {
+      "customer": "Alex Johnson",
+      "email": "alex@example.com",
+      "product": "Wireless Headphones Pro",
+      "status": "shipped",
+      "eta": "June 2, 2026",
+      "tracking": "TRK-8849201"
+    },
+    "ORD-1002": {
+      "customer": "Maria Garcia",
+      "email": "maria@example.com",
+      "product": "Smart Watch Series 5",
+      "status": "processing",
+      "eta": "June 5, 2026",
+      "tracking": null
+    },
+    "ORD-1003": {
+      "customer": "Sam Lee",
+      "email": "sam@example.com",
+      "product": "USB-C Hub Deluxe",
+      "status": "delivered",
+      "eta": "May 28, 2026",
+      "tracking": "TRK-7723100"
+    }
+  },
+  "faqs": [
+    {
+      "q": "return policy",
+      "a": "You can return any item within 30 days of delivery for a full refund. Items must be unused and in original packaging."
+    },
+    {
+      "q": "shipping time",
+      "a": "Standard shipping takes 3–5 business days. Express shipping (1–2 days) is available at checkout."
+    },
+    {
+      "q": "warranty",
+      "a": "All electronics include a 1-year manufacturer warranty. Extended warranty plans are available for purchase."
+    },
+    {
+      "q": "refund",
+      "a": "Refunds are processed within 5–7 business days after we receive your returned item."
+    },
+    {
+      "q": "cancel order",
+      "a": "Orders can be cancelled within 2 hours of placement. After that, please contact support."
+    }
+  ],
+  "products": {
+    "Wireless Headphones Pro": {
+      "price": 149.99,
+      "stock": "in stock",
+      "features": "Active noise cancellation, 40hr battery, Bluetooth 5.3"
+    },
+    "Smart Watch Series 5": {
+      "price": 299.99,
+      "stock": "in stock",
+      "features": "Heart rate monitor, GPS, 7-day battery"
+    },
+    "USB-C Hub Deluxe": {
+      "price": 49.99,
+      "stock": "low stock",
+      "features": "7 ports, 100W pass-through charging, 4K HDMI"
+    }
+  }
+}
